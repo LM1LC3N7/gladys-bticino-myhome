@@ -6,6 +6,8 @@ uses [semantic versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-08
+
 ### Changed
 
 - Cover: the official logo of BTicino (with its trademark notice)
@@ -30,6 +32,7 @@ uses [semantic versioning](https://semver.org/).
   again before any other request.
 - Set points and the automatic mode off by default, the zone read just before.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-bticino-myhome/compare/v0.1.2...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-bticino-myhome/compare/v0.1.3...HEAD
+[0.1.3]: https://github.com/LM1LC3N7/gladys-bticino-myhome/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-bticino-myhome/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-bticino-myhome/releases/tag/v0.1.1
