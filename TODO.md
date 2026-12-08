@@ -35,6 +35,7 @@
 - No `keywords` / `countries` in the manifest (Gladys 5.3.0 only).
 - WHO 4 DIMENSION 22 frames are never built (they crash the thermoregulation
   daemon of the Linux gateways, OWNd's `destructive_frame_error`).
+- 2026-12-08 — Logo: permitted; privacy page https://www.bticino.com//privacy-and-cookie-use has no logo clause; logo https://www.bticino.com/themes/custom/bticinocombase2026/images/logo-bticino.svg (site header); holder 'Bticino SpA' read in the footer of bticino.com.
 
 ## Unknowns (no hardware)
 

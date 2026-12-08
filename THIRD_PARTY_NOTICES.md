@@ -247,3 +247,5 @@ OWNd is distributed under the Apache License, Version 2.0, reproduced below.
 `src/publisher.js` comes from LM1LC3N7/gladys-velbus, `src/store.js` from
 LM1LC3N7/gladys-becker, `test/helpers/clock.js` from gladys-testkit: the same
 author, the same Apache License 2.0.
+
+BTicino and its logo are trademarks of Bticino SpA. This integration is unofficial and is not affiliated with, endorsed or sponsored by Bticino SpA.

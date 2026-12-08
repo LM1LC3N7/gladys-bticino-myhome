@@ -145,3 +145,5 @@ toutes les 5 min. Si `/data` est illisible, il n’est jamais écrasé et il est
 
 Le code est sur <https://github.com/LM1LC3N7/gladys-bticino-myhome> (Apache-2.0). Il porte en JavaScript une
 partie d’OWNd (OpenWebNet-HA, Apache-2.0 depuis le 2026-09-29), voir `THIRD_PARTY_NOTICES.md`.
+
+BTicino et son logo sont des marques de Bticino SpA. Cette intégration est non officielle, sans lien avec Bticino SpA ni approuvée par Bticino SpA.

@@ -25,3 +25,5 @@ node scripts/mutants.mjs   # the mutants of the guards (run it under memcap)
 ```
 
 Licence: Apache-2.0.
+
+BTicino and its logo are trademarks of Bticino SpA. This integration is unofficial and is not affiliated with, endorsed or sponsored by Bticino SpA.

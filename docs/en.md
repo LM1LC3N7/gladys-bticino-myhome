@@ -139,3 +139,5 @@ read. A gateway that does not answer is tried again after 10 s, 30 s, 1 min, 2 m
 
 The code is at <https://github.com/LM1LC3N7/gladys-bticino-myhome> (Apache-2.0). It ports part of OWNd
 (OpenWebNet-HA, Apache-2.0 since 2026-09-29) to JavaScript, see `THIRD_PARTY_NOTICES.md`.
+
+BTicino and its logo are trademarks of Bticino SpA. This integration is unofficial and is not affiliated with, endorsed or sponsored by Bticino SpA.
